@@ -1,1 +1,1 @@
-![Use Case](https://cloud.githubusercontent.com/assets/1927731/10764624/5b0101ec-7ccf-11e5-857a-78d2e7acbd85.png)
+![Use Case](https://cloud.githubusercontent.com/assets/1927731/10765298/5d59b5bc-7cd2-11e5-9abc-d114679f1cee.png)
