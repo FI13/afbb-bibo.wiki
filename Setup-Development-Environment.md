@@ -1,5 +1,3 @@
-# Setup Development Environment
-
 1. Download **Eclipse for RCP and RAP Developers** from [eclipse.org](https://www.eclipse.org/downloads/)
 1. Install the **Java Runtime Environment** (JRE) if not already present from [java.com](https://www.java.com/download/)
    Make sure you install the version (32 or 64-bit) that matches your eclipse version. You can install both if you want to.
